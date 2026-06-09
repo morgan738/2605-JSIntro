@@ -1,40 +1,41 @@
 /*********************** Debugging Practice ***********************/
 //1
-//console.log("Hello World')
+console.log("Hello World");
 
 //2
-//console.log("Bye" + "Bye" "Bye")
+console.log("Bye" + "Bye" + "Bye");
 
 //3
-/* const favoriteIceCream = "Vanilla"
-favoriteIceCream = "cookie dough"
-console.log(favIceCream) */
+let favoriteIceCream = "Vanilla";
+favoriteIceCream = "cookie dough";
+console.log(favoriteIceCream);
 
 //4
-//console.log("Hello World?"
+console.log("Hello World?");
 
 //5
-//const numbeans 281
+const numbeans = 281;
 
 //6
-/* console.logkittens)
-let kittens = "kittens are adorable" */
+let kittens = "kittens are adorable";
+console.log(kittens);
 
 //7
-/* let first name = "Cody";
-console.log(first name); */
+let firstName = "Cody";
+console.log(firstName);
 
 //8
-/* let snack;
-console.log(snack); */
+let snack;
+snack = "pocky";
+console.log(snack);
 
 //9
-/* let numbersA = 30;
+let numbersA = 30;
 const numberB = 25;
-console.log(nunberA + nunbersB); */
+console.log(numbersA + numberB);
 
 /////////////////////////////////////////////////////////////////
-/* 
+
 let myFavColor = "blue";
 let yourFavColor = "red";
 
@@ -44,4 +45,4 @@ myFavColor = "green";
 //What gets output here?
 
 console.log(myFavColor);
-console.log(yourFavColor); */
+console.log(yourFavColor);
